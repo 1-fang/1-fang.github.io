@@ -93,7 +93,6 @@ window.PROFILE = {
         "Youhua Li",
         "Xinyu Fang",
         "Yiqi Sun",
-        "Pengfei Guo",
         "Zuojun (Max) Shen",
         "Houmin Yan"
       ],
