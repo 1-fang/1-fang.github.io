@@ -8,7 +8,7 @@ window.PROFILE = {
   "email": "2976741641fxy@gmail.com",
   "github": "https://github.com/1-fang",
   "about": [
-    "I received my bachelor’s degree from Hefei University of Technology in 2025. In 2024, I was an invited exchange student at National Tsing Hua University in Taiwan.",
+    "I received my bachelor’s degree from Hefei University of Technology in 2025. In 2024, I was an invited exchange student in Computer Science at National Tsing Hua University in Taiwan.",
     [
       "Since graduating, I have worked as a research assistant at the University of Science and Technology of China (USTC) and City University of Hong Kong (CityUHK). I am fortunate to work with ",
       {
@@ -349,7 +349,7 @@ window.PROFILE = {
   "service": [
     {
       "category": "Reviewer",
-      "text": "CVPR, ICLR, WSDM, ICASSP, and CIKM."
+      "text": "CVPR, ICLR, WSDM, ICASSP, CIKM, and NeurIPS."
     }
   ],
   "experience": [
@@ -363,7 +363,7 @@ window.PROFILE = {
     },
     {
       "date": "2024",
-      "text": "Invited Exchange Student, National Tsing Hua University, Taiwan."
+      "text": "Invited Exchange Student in Computer Science, National Tsing Hua University, Taiwan."
     }
   ],
   "researchInterests": [
