@@ -8,7 +8,8 @@
 
 /* Publication rows match the reference site's type and fixed 40/60 layout. */
 .publication-group { margin-bottom: 26px; }
-.publication-group-title { font-size: 16px; font-weight: 700; color: #494e52; margin: 22px 0 0; }
+.publication-status { font-size: 14px; font-style: italic; font-weight: 400; margin: 10px 0 0; }
+.publication-group-title { font-size: 18px; font-weight: 700; color: #494e52; margin: 22px 0 0; }
 .publication { display: flex; flex-direction: row; flex-wrap: nowrap; align-items: center; gap: 0; padding: 30px 0; border-bottom: 1px solid #efefef; scroll-margin-top: 84px; }
 .publication + .publication { border-top: 0; }
 .publication-visual { flex: 0 0 40%; width: 40%; min-width: 0; }
