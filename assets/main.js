@@ -24,7 +24,7 @@
       <li>${icon("pin")}<span>${esc(p.location)}</span></li>
       ${p.email ? `<li>${icon("mail")}<a href="mailto:${esc(p.email)}" title="${esc(p.email)}" aria-label="Email: ${esc(p.email)}">Email</a></li>` : ""}
       ${contact("github","GitHub",p.github)}
-      <li>${icon("document")}<a href="assets/Xinyu_Fang_CV.pdf">CV (PDF)</a></li>
+      <li>${icon("document")}<a href="assets/Xin%20Yu%20Fang-%20Phd-%20Application-%20CV.pdf">CV (PDF)</a></li>
     </ul></details>`;
   document.getElementById("about-me").innerHTML = p.about.map(t => `<p>${richText(t)}</p>`).join("") + (p.researchInterests?.length ? `<p class="research-interests"><strong>Research interests:</strong> ${esc(p.researchInterests)}</p>` : "") + (p.announcement ? `<p class="announcement">${esc(p.announcement)}</p>` : "");
   const timeline = items => items.map(i => `<li><span class="date">${esc(i.date)}</span>${richText(i.text)}</li>`).join("");

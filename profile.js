@@ -9,14 +9,7 @@ window.PROFILE = {
   "github": "https://github.com/1-fang",
   "about": [
     "I received my bachelor’s degree from Hefei University of Technology in 2025. In 2024, I was an invited exchange student in Computer Science at National Tsing Hua University in Taiwan.",
-    [
-      "Since graduating, I have worked as a research assistant at the University of Science and Technology of China (USTC) and City University of Hong Kong (CityUHK). I am fortunate to work with ",
-      {
-        "text": "Youhua Li",
-        "url": "https://youhua97.github.io/"
-      },
-      " and Yiqi Sun at CityUHK."
-    ]
+    "Since graduating, I have worked as a research assistant at the University of Science and Technology of China (USTC) and City University of Hong Kong (CityUHK). At CityUHK, I am advised by Yiqi Sun."
   ],
   "announcement": "I am preparing to apply for PhD programs in Information Systems.",
   "news": [
@@ -109,7 +102,7 @@ window.PROFILE = {
       "imageHeight": 1590,
       "imageAlt": "Assortment optimization framework: offline LLM program synthesis and verification, reinforcement learning with a Global State Builder and Local Reward Reshaper, and online constrained sequential decisions.",
       "group": "Operations Management and FinTech",
-      "venue": "Management Science",
+      "venue": "a UTD 24 journal",
       "status": "Preparing for submission",
       "badge": "Manuscript",
       "description": "",
