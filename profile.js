@@ -296,6 +296,55 @@ window.PROFILE = {
       "paper": "",
       "code": "",
       "project": "https://veclynxlab.github.io/W3-NewsAlpha-page/"
+    },
+    {
+      "slug": "ldprec",
+      "title": "LLM-Driven Preference Learning for Cold-Item Recommendation with Offline Reinforcement Learning",
+      "authors": [
+        "Xiaoxuan Dong",
+        "Xinyu Fang",
+        "Ersheng Ni",
+        "Boyi Zhang",
+        "Youhua Li"
+      ],
+      "venue": "DASFAA 2027",
+      "status": "Under Review",
+      "badge": "Under Review · CCF B",
+      "group": "Manuscripts Under Review",
+      "description": "",
+      "image": "assets/publications/ldprec-method.webp",
+      "imageWidth": 2400,
+      "imageHeight": 1350,
+      "imagePending": false,
+      "imageAlt": "LDPRec method overview showing offline program discovery, state and action preference programs, and offline policy training.",
+      "paper": "",
+      "project": "",
+      "code": "https://anonymous.4open.science/r/LDPRec-817D/"
+    },
+    {
+      "slug": "rmp",
+      "title": "RMP: Factorized Key-Slot Memory and Dynamic Reading for Efficient LLM Personalization",
+      "authors": [
+        "Ersheng Ni",
+        "Zihao Rao",
+        "Xinyu Fang",
+        "Boyi Zhang",
+        "Xiaoxuan Dong",
+        "Youhua Li"
+      ],
+      "venue": "DASFAA 2027",
+      "status": "Under Review",
+      "badge": "Under Review · CCF B",
+      "group": "Manuscripts Under Review",
+      "description": "",
+      "image": "assets/publications/rmp-method.webp",
+      "imageWidth": 2400,
+      "imageHeight": 1352,
+      "imagePending": false,
+      "imageAlt": "RMP method overview showing factorized key-slot memory, a dynamic memory reader, and two-stage shared adaptation.",
+      "paper": "",
+      "project": "",
+      "code": ""
     }
   ],
   "service": [
