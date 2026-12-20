@@ -14,6 +14,16 @@ window.PROFILE = {
   "announcement": "I am preparing to apply for PhD programs in Information Systems.",
   "news": [
     {
+      "date": "2026.12",
+      "text": [
+        {
+          "text": "W3α",
+          "url": "#w3alpha"
+        },
+        " has been accepted as a short paper at WSDM!"
+      ]
+    },
+    {
       "date": "2026.11",
       "text": [
         "Our paper ",
@@ -101,9 +111,9 @@ window.PROFILE = {
       "imageHeight": 1590,
       "imageAlt": "Assortment optimization framework: offline LLM program synthesis and verification, reinforcement learning with a Global State Builder and Local Reward Reshaper, and online constrained sequential decisions.",
       "group": "Operations Management and FinTech",
-      "venue": "a UTD 24 journal",
-      "status": "Preparing for submission",
-      "badge": "Manuscript",
+      "venue": "Management Science",
+      "status": "Submitted",
+      "badge": "Submitted",
       "description": "",
       "imagePending": false,
       "paper": "",
@@ -157,8 +167,8 @@ window.PROFILE = {
         "Yongxin Ni",
         "Youhua Li"
       ],
-      "venue": "2026",
-      "status": "Under Review",
+      "venue": "WSDM (Short Paper)",
+      "status": "Accepted",
       "group": "Operations Management and FinTech",
       "description": "",
       "image": "assets/publications/w3alpha-method.svg",

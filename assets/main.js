@@ -24,7 +24,7 @@
       <li>${icon("pin")}<span>${esc(p.location)}</span></li>
       ${p.email ? `<li>${icon("mail")}<a href="mailto:${esc(p.email)}" title="${esc(p.email)}" aria-label="Email: ${esc(p.email)}">Email</a></li>` : ""}
       ${contact("github","GitHub",p.github)}
-      <li>${icon("document")}<a href="assets/Xin%20Yu%20Fang-%20Phd-%20Application-%20CV.pdf">CV (PDF)</a></li>
+      <li>${icon("document")}<a href="assets/Xinyu_Fang_PhD_Application_CV.pdf">CV (PDF)</a></li>
     </ul></details>`;
   document.getElementById("about-me").innerHTML = p.about.map(t => `<p>${richText(t)}</p>`).join("") + (p.researchInterests?.length ? `<p class="research-interests"><strong>Research interests:</strong> ${esc(p.researchInterests)}</p>` : "") + (p.announcement ? `<p class="announcement">${esc(p.announcement)}</p>` : "");
   const timeline = items => items.map(i => `<li><span class="date">${esc(i.date)}</span>${richText(i.text)}</li>`).join("");
@@ -36,8 +36,8 @@
   function publicationRow(item) {
     const figure = `<img class="pub-image${item.imagePending ? " pending-figure" : ""}" src="${esc(item.image)}" alt="${esc(item.imageAlt)}" width="${item.imageWidth}" height="${item.imageHeight}" loading="lazy" decoding="async">`;
     const links = [["Paper",item.paper],["Code",item.code],["Project",item.project]].filter(([,url]) => safeUrl(url));
-    const venueLine = item.status === "Preparing for submission"
-      ? `Preparing for submission to ${item.venue}.`
+    const venueLine = item.status === "Submitted"
+      ? `Submitted to ${item.venue}.`
       : item.status === "Under Review" ? item.venue : `${item.venue} · ${item.status}`;
     const venueBadge = item.badge || (item.status === "Under Review" ? "Under Review" : item.venue.startsWith("Pattern Recognition Letters") ? "PRL 2026" : item.venue.replace(" (Main Conference)", ""));
     return `<article class="publication" id="${esc(item.slug)}">
@@ -52,9 +52,11 @@
   document.getElementById("publication-list").innerHTML = topics.map(topic => {
     const papers = p.publications.filter(item => item.group === topic);
     const accepted = item => item.status === "Published" || item.status === "Accepted";
+    const pending = papers.filter(item => !accepted(item));
+    const pendingLabel = pending.some(item => item.status === "Submitted") ? "Submitted or Under Review" : "Under Review";
     const subgroups = [
       ["Published or Accepted", papers.filter(accepted)],
-      ["Under Review", papers.filter(item => !accepted(item))]
+      [pendingLabel, pending]
     ];
     return `<div class="publication-group"><h3 class="publication-group-title">${esc(topic)}</h3>
       ${subgroups.filter(([, items]) => items.length).map(([label, items]) =>
